@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ghera\\OneDrive\\Desktop\\CIS580\\hello-game\\hello-game.csproj": {}
+    "C:\\Users\\ghera\\Desktop\\CIS580\\hello-game\\hello-game.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ghera\\OneDrive\\Desktop\\CIS580\\hello-game\\hello-game.csproj": {
+    "C:\\Users\\ghera\\Desktop\\CIS580\\hello-game\\hello-game.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ghera\\OneDrive\\Desktop\\CIS580\\hello-game\\hello-game.csproj",
+        "projectUniqueName": "C:\\Users\\ghera\\Desktop\\CIS580\\hello-game\\hello-game.csproj",
         "projectName": "hello-game",
-        "projectPath": "C:\\Users\\ghera\\OneDrive\\Desktop\\CIS580\\hello-game\\hello-game.csproj",
+        "projectPath": "C:\\Users\\ghera\\Desktop\\CIS580\\hello-game\\hello-game.csproj",
         "packagesPath": "C:\\Users\\ghera\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ghera\\OneDrive\\Desktop\\CIS580\\hello-game\\obj\\",
+        "outputPath": "C:\\Users\\ghera\\Desktop\\CIS580\\hello-game\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

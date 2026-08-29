@@ -1,2 +1,2 @@
-﻿using var game = new hello_game.Game1();
+﻿using var game = new HelloGameExample.HelloGame();
 game.Run();
